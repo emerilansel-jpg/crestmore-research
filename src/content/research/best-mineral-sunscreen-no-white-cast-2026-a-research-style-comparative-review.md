@@ -34,11 +34,9 @@ date: 2026-12-02
 ---
 
 # Best Mineral Sunscreen No White Cast (2026): A Research-Style Comparative Review
-
-![mineral-sunscreen_-no-white-cast.png](/images/posts/best-mineral-sunscreen-no-white-cast-2026-a-research-style-comparative-review/mineral-sunscreen_-no-white-cast.png)
+[mineral-sunscreen_-no-white-cast.png](/images/posts/best-mineral-sunscreen-no-white-cast-2026-a-research-style-comparative-review/mineral-sunscreen_-no-white-cast.png)
 
 **By Dr. Sarah Whitmore, Head of Research | December 2, 2026**
-
 **Research Firm:** Crestmore Research  
 **Website:** https://crestmoreresearch.com/  
 **Media Inquiries:** research@crestmoreresearch.com | +1 (212) 555-0190
